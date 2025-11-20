@@ -1,0 +1,160 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Centrado del botón Depositar usando márgenes automáticos */
+#Depositar {
+  display: flex; 
+  margin: 20px auto 0 auto; 
+  width: 75%; 
+  background-color: #0d6efd; 
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+}
+#btnHistorial{
+  width: auto;
+}
+#historialContainer{
+display: none; margin: 2em auto; max-width: 90%;
+}
+#Depositar:hover {
+background-color: white;
+color: #0d6efd;
+  border: 1px solid #0d6efd;
+
+}
+.cambio {
+  display: flex; 
+  margin: 20px auto 0 auto; 
+  width: 75%; 
+  background-color: #0d6efd; 
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+}
+
+.cambio:hover {
+background-color: white;
+color: #0d6efd;
+  border: 1px solid #0d6efd;
+
+}
+#Retirar{
+    display: flex; 
+  margin: 20px auto 0 auto; 
+  width: 75%; 
+  border: none;
+  background-color: #0d6efd; 
+  color: #ffffff;
+  border-radius: 5px;
+}
+#Retirar:hover {
+background-color: white;
+color: #0d6efd;
+  border: 1px solid #0d6efd;
+
+}
+
+
+header {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 1.5em;
+}
+
+/* Estilo unificado para ambos contenedores MAIN */
+.containerDepositar
+ {
+  display: flex;
+  justify-content: space-around;
+  margin: 2em;
+  flex-wrap: wrap;
+}
+.containerRetirar {
+  display: none;
+  justify-content: space-around;
+  margin: 2em;
+  flex-wrap: wrap;
+}
+
+/* Estilo unificado para todas las SECCIONES */
+section {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 40%;
+  min-width: 300px;
+  margin-top: 5%;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 95%;
+  padding: 4px;
+  margin-top: 5px;
+}
+
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 15px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+.grid-form .botones-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; 
+  margin-bottom: 15px; 
+}
+
+/* Aplica estilos a todos los inputs tipo botón dentro de ese contenedor */
+.botones-container input[type="button"] {
+  width: 100%; 
+  padding: 10px;
+  background-color: #e9ecef; 
+  color: #0d6efd;
+  border: 1px solid #0d6efd;
+  border-radius: 5px;
+}
+
+/* Estilo hover para los botones de denominación */
+.botones-container input[type="button"]:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+#historialContainer table th, #historialContainer table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+#historialContainer h2 {
+    margin-bottom: 15px;
+}

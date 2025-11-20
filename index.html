@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/miStyle.css"> 
+    <title>Ahorro</title>
+</head>
+<body>
+
+    <header>
+        <h1>Caja de ahorros</h1>
+        <p>Deposita y Retira Efectivo</p>
+    </header>
+
+    <main class="containerDepositar">
+        <section class="formulario">
+            <form id="forma" class="grid-form">
+                <h2>Tipo de moneda o billete que deseas ingresar</h2> 
+                <div class="botones-container">
+                    <input type="button" value="1">
+                    <input type="button" value="2">
+                    <input type="button" value="5">
+                    <input type="button" value="10">
+                    <input type="button" value="20">
+                    <input type="button" value="50">
+                    <input type="button" value="100">
+                    <input type="button" value="200">
+                    <input type="button" value="500">
+                </div>
+                <input type="text" id="montoTemporal" value="0" readonly> 
+                <input id="Depositar" type="submit" value="Depositar">
+            </form>
+            <input class="cambio" type="button" value="Retirar">
+        </section>
+        
+        <section class="resultado">
+            <h2>Tu ahorro es de:</h2>
+            <p id="resumen"></p>
+        </section>
+    </main>
+
+    <main class="containerRetirar" style="display: none;">
+        <section class="formulario">
+            <form id="formaRetiro">
+                <label for="montoRetiro">Monto de Retiro</label>
+                <input type="number" id="montoRetiro" placeholder="Ejem: 10000.00" required min="0.01" step="any">
+                <input id="Retirar" type="submit" value="Retirar">   
+            </form>
+            <input class="cambio" type="button" value="Depositar">
+        </section>
+        
+        <section class="resultado">
+            <h2>Tu ahorro es de:</h2>
+            <p id="resumen"></p>
+        </section>
+    </main> 
+    
+    <div style="text-align: center; margin-top: 20px;">
+        <button id="btnHistorial" >Historial</button>
+    </div>
+    <section id="historialContainer" class="resultado">
+        <h2>Historial de Movimientos</h2>
+        <div id="listaMovimientos"></div>
+        <button id="btnCloseHistorial">Cerrar Historial</button>
+    </section>
+ 
+    <script src="js/miScript.js"></script>
+</body>
+</html>
